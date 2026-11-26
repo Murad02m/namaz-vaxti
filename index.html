@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Namaz vaxtı — azan, Quran və dualar</title>
+<meta name="description" content="Namaz vaxtları Qafqaz Müsəlmanları İdarəsinin rəsmi təqviminə uyğun. Azan, Quran, dualar, təsbeh və qiblə — hamısı bir tətbiqdə. Pulsuz, Android üçün.">
+<meta name="theme-color" content="#14583d">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Namaz vaxtı — azan, Quran və dualar">
+<meta property="og:description" content="Namaz vaxtları QMİ-nin rəsmi təqviminə uyğun. Azan, Quran, dualar, təsbeh və qiblə. Pulsuz.">
+<meta property="og:image" content="https://krypt0nlab.github.io/namaz-vaxti/og.png">
+<meta property="og:url" content="https://krypt0nlab.github.io/namaz-vaxti/">
+<meta property="og:locale" content="az_AZ">
+<style>
+  :root {
+    --green-1: #1f7a55;
+    --green-2: #14583d;
+    --green-3: #0d3d2a;
+    --gold: #e3c16f;
+    --text: #17231d;
+    --muted: #5b6b62;
+    --bg: #f4f7f5;
+    --card: #ffffff;
+    --line: #e1e8e4;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif;
+    line-height: 1.5;
+  }
+  a { color: inherit; }
+
+  .hero {
+    background: radial-gradient(120% 90% at 50% 0%, var(--green-1) 0%, var(--green-2) 55%, var(--green-3) 100%);
+    color: #fff; overflow: hidden;
+  }
+  .hero-inner {
+    max-width: 1040px; margin: 0 auto; padding: 40px 16px 0;
+    display: grid; gap: 32px; align-items: end;
+  }
+  .brand { display: flex; align-items: center; gap: 14px; }
+  .brand img { width: 64px; height: 64px; border-radius: 16px; box-shadow: 0 6px 18px rgba(0,0,0,.25); }
+  .brand span { font-size: 15px; color: #cfe6da; }
+  h1 { margin: 22px 0 0; font-size: clamp(40px, 9vw, 64px); line-height: 1.05; letter-spacing: -1px; }
+  .lead { margin: 14px 0 0; font-size: clamp(18px, 4.6vw, 22px); color: #e8f3ec; max-width: 520px; }
+  .lead b { color: var(--gold); font-weight: 600; }
+
+  .cta { display: inline-flex; align-items: center; gap: 12px; margin-top: 26px;
+    background: #fff; color: var(--green-2); text-decoration: none; font-weight: 700;
+    font-size: 19px; padding: 16px 26px; border-radius: 16px;
+    box-shadow: 0 10px 28px rgba(0,0,0,.25); transition: transform .15s ease; }
+  .cta:active { transform: scale(.98); }
+  .cta svg { flex: none; }
+  .note { margin: 12px 0 0; font-size: 14px; color: #cfe6da; }
+
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+  .chip { font-size: 14px; padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,.14); }
+
+  .phone-wrap { display: flex; justify-content: center; }
+  .phone {
+    width: min(300px, 78vw); background: #0a0a0a; padding: 10px 10px 0;
+    border-radius: 40px 40px 0 0; box-shadow: 0 -10px 50px rgba(0,0,0,.35);
+  }
+  .phone img { display: block; width: 100%; height: auto; border-radius: 30px 30px 0 0; }
+
+  main { max-width: 1040px; margin: 0 auto; padding: 40px 16px 24px; }
+  h2 { font-size: 26px; margin: 0 0 18px; }
+  .grid { display: grid; gap: 14px; grid-template-columns: 1fr; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px 18px 16px; }
+  .card .ico { font-size: 28px; line-height: 1; }
+  .card h3 { margin: 10px 0 4px; font-size: 18px; }
+  .card p { margin: 0; color: var(--muted); font-size: 15.5px; }
+
+  .langs { margin: 26px 0 0; color: var(--muted); font-size: 15.5px; }
+
+  .bottom {
+    margin: 36px 0 0; padding: 28px 20px; border-radius: 22px; text-align: center; color: #fff;
+    background: linear-gradient(135deg, var(--green-1), var(--green-3));
+  }
+  .bottom h2 { margin: 0; color: #fff; }
+  .bottom p { margin: 8px 0 0; color: #cfe6da; }
+
+  footer { max-width: 1040px; margin: 0 auto; padding: 8px 16px 36px; color: var(--muted); font-size: 14px;
+    display: flex; flex-wrap: wrap; gap: 8px 18px; }
+
+  @media (min-width: 720px) {
+    .hero-inner { grid-template-columns: 1.1fr .9fr; padding-top: 56px; }
+    .hero-text { padding-bottom: 56px; }
+    .grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (min-width: 980px) {
+    .grid { grid-template-columns: repeat(3, 1fr); }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-text">
+      <div class="brand">
+        <img src="icon.png" alt="Namaz vaxtı ikonu" width="64" height="64">
+        <span>Android üçün pulsuz tətbiq</span>
+      </div>
+      <h1>Namaz vaxtı</h1>
+      <p class="lead">Namaz vaxtları <b>Qafqaz Müsəlmanları İdarəsinin rəsmi təqviminə</b> uyğun. Azan, Quran və dualar — hamısı bir tətbiqdə.</p>
+      <a class="cta play" href="https://play.google.com/store/apps/details?id=az.muslimaz">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 6 3.5z"/></svg>
+        Google Play-dən yüklə
+      </a>
+      <p class="note">Pulsuz · Android 8.0 və daha yeni</p>
+      <div class="chips">
+        <span class="chip">🔔 Azan</span>
+        <span class="chip">📖 Quran</span>
+        <span class="chip">🤲 Dualar</span>
+        <span class="chip">📿 Təsbeh</span>
+        <span class="chip">🧭 Qiblə</span>
+      </div>
+    </div>
+    <div class="phone-wrap">
+      <div class="phone">
+        <img src="screen.png" alt="Namaz vaxtı tətbiqinin əsas ekranı: Bakı üçün bugünkü namaz vaxtları" width="540" height="970">
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <h2>Tətbiqdə nələr var</h2>
+  <div class="grid">
+    <div class="card">
+      <div class="ico">🕌</div>
+      <h3>Rəsmi QMİ vaxtları</h3>
+      <p>Bakı, Gəncə, Naxçıvan, Şəki, Lənkəran və daha 11 şəhər üçün vaxtlar QMİ təqvimindən götürülür. İnternet olmadan da işləyir.</p>
+    </div>
+    <div class="card">
+      <div class="ico">🔔</div>
+      <h3>Azan</h3>
+      <p>Namaz vaxtı gələndə azan oxunur — telefon səssiz rejimdə olsa belə. Bir düymə ilə dayandırılır.</p>
+    </div>
+    <div class="card">
+      <div class="ico">📖</div>
+      <h3>Quran</h3>
+      <p>114 surə: ərəbcə mətn, Azərbaycan dilində tərcümə və oxunuş.</p>
+    </div>
+    <div class="card">
+      <div class="ico">🤲</div>
+      <h3>Dualar</h3>
+      <p>Gündəlik dualar ərəbcə, oxunuşu və mənası ilə.</p>
+    </div>
+    <div class="card">
+      <div class="ico">📿</div>
+      <h3>Təsbeh</h3>
+      <p>Zikrləri asanlıqla sayın — ekrana toxunmaq kifayətdir.</p>
+    </div>
+    <div class="card">
+      <div class="ico">🧭</div>
+      <h3>Qiblə və təqvim</h3>
+      <p>Qiblə istiqaməti, aylıq namaz cədvəli və hicri tarix.</p>
+    </div>
+  </div>
+
+  <p class="langs">Tətbiq üç dildədir: Azərbaycan, rus və ingilis.</p>
+
+  <section class="bottom">
+    <h2>Namaz vaxtını qaçırmayın</h2>
+    <p>Pulsuz · Android 8.0 və daha yeni</p>
+    <a class="cta play" href="https://play.google.com/store/apps/details?id=az.muslimaz">
+      <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 6 3.5z"/></svg>
+      Google Play-dən yüklə
+    </a>
+  </section>
+</main>
+
+<footer>
+  <span>© 2026 Krypton Lab</span>
+  <a href="https://sites.google.com/view/namazvaxtiprivacypolicy">Məxfilik siyasəti</a>
+</footer>
+
+<script>
+  // Reklamdan gələnləri Play Console-da görmək üçün UTM etiketlərini Google Play linkinə ötürürük.
+  (function () {
+    var p = new URLSearchParams(location.search);
+    function clean(v, d) { return v && /^[\w.-]{1,60}$/.test(v) ? v : d; }
+    var ref = "utm_source=" + clean(p.get("utm_source"), "website") +
+              "&utm_medium=" + clean(p.get("utm_medium"), "landing") +
+              "&utm_campaign=" + clean(p.get("utm_campaign"), "site");
+    var url = "https://play.google.com/store/apps/details?id=az.muslimaz&referrer=" + encodeURIComponent(ref);
+    var links = document.querySelectorAll("a.play");
+    for (var i = 0; i < links.length; i++) links[i].href = url;
+  })();
+</script>
+</body>
+</html>
